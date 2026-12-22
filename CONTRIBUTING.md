@@ -2,39 +2,24 @@
 
 Thank you for your interest in contributing to this project! We appreciate your enthusiasm.
 
-## Current Status
+## How to Participate
 
-This project is in its **early stages**. We are not yet accepting code contributions while we establish:
+| Channel | Use For |
+| ------- | ------- |
+| [GitHub Discussions](https://github.com/rpothin/terraform-powerplatform-res-environment/discussions) | Questions, ideas, and community support |
+| [GitHub Issues](https://github.com/rpothin/terraform-powerplatform-res-environment/issues) | Actionable bug reports and concrete proposals |
 
-- Coding guidelines and style standards
-- Testing requirements and patterns
-- Code review processes
-- CI/CD pipeline maturity
-
-## How You Can Help Today
-
-Even though we're not accepting code contributions yet, there are several ways you can participate:
-
-| Channel                                 | Use For                                                        |
-| --------------------------------------- | -------------------------------------------------------------- |
-| [GitHub Issues](../../issues)           | Report bugs, suggest features                                  |
-| [GitHub Discussions](../../discussions) | General conversations, ideas, community support, ask questions |
+Start ideas in Discussions; a concrete proposal can then be captured in an issue.
+The owner retains implementation control, with Copilot assistance. Community
+implementation pull requests are not accepted; owner-authored and automated
+maintenance pull requests remain part of the workflow.
 
 ### Filing Issues
 
-- **Bug reports**: Use the [bug report template](../../issues/new?template=bug_report.yml)
-- **Feature requests**: Use the [feature request template](../../issues/new?template=feature_request.yml)
+- **Bug reports**: Use the [bug report template](https://github.com/rpothin/terraform-powerplatform-res-environment/issues/new?template=bug_report.yml).
+- **Concrete proposals**: Use the [feature request template](https://github.com/rpothin/terraform-powerplatform-res-environment/issues/new?template=feature_request.yml).
 
-## When Will Code Contributions Open?
-
-We plan to open code contributions once the following are in place:
-
-1. Documented coding standards and style guide
-2. Comprehensive test coverage requirements
-3. Established code review workflow
-4. Mature CI/CD pipelines
-
-We will update this file and announce when code contributions are welcome. Watch this repository to stay informed.
+For vulnerabilities, use the private reporting route in [SECURITY.md](SECURITY.md).
 
 ## Code of Conduct
 

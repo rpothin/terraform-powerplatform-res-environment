@@ -1,11 +1,13 @@
 name: Feature Request
-description: Suggest a new feature or enhancement
+description: Propose a concrete feature or enhancement
 labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for suggesting a feature! Please describe your idea below.
+        For initial ideas and questions, start a discussion:
+        https://github.com/rpothin/terraform-powerplatform-res-environment/discussions
+        Use this form for a concrete, actionable proposal.
 
   - type: textarea
     id: description

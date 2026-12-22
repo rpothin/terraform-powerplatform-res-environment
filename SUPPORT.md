@@ -8,8 +8,8 @@ This is a **community-maintained** open-source project. Support is provided on a
 
 | Channel                                 | Use For                                 |
 | --------------------------------------- | --------------------------------------- |
-| [GitHub Issues](../../issues)           | Bug reports and feature requests        |
-| [GitHub Discussions](../../discussions) | Questions, ideas, and community support |
+| [GitHub Issues](https://github.com/rpothin/terraform-powerplatform-res-environment/issues) | Actionable bug reports and concrete proposals |
+| [GitHub Discussions](https://github.com/rpothin/terraform-powerplatform-res-environment/discussions) | Questions, ideas, and community support |
 | [README](README.md)                     | Module documentation, usage examples    |
 | [Examples](examples/)                   | Working example configurations          |
 | [Tests](tests/)                         | Test patterns and usage references      |
@@ -18,11 +18,15 @@ This is a **community-maintained** open-source project. Support is provided on a
 
 Please check the following before opening a new issue:
 
-1. **Search existing issues** — Your question may already be answered.
+1. **Search existing discussions and issues** — Your question may already be answered.
 2. **Check the README** — Review the module documentation for usage guidance.
 3. **Review the examples** — The `examples/` directory contains working configurations.
 4. **Verify your versions** — Ensure you're using supported versions of Terraform and the Power Platform provider.
 5. **Minimal reproduction** — If reporting a bug, include a minimal Terraform configuration that reproduces the issue.
+
+Start ideas and questions in Discussions. Use Issues for actionable bugs and
+concrete proposals; report security vulnerabilities privately as described in
+[SECURITY.md](SECURITY.md).
 
 ## Related Resources
 
