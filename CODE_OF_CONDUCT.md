@@ -43,9 +43,9 @@ We agree to restrict the following behaviors in our community. Instances, threat
 
 Tensions can occur between community members even when they are trying their best to collaborate. Not every conflict represents a code of conduct violation, and this Code of Conduct reinforces encouraged behaviors and norms that can help avoid conflicts and minimize harm.
 
-When an incident occurs, report it promptly. For a report that can be shared publicly, [open an issue in this repository](https://github.com/rpothin/terraform-powerplatform-res-environment/issues/new/choose). Do not include private or sensitive information in a public issue. For sensitive matters, use [GitHub's abuse reporting form](https://github.com/contact/report-abuse); this reports to GitHub, not privately to the repository owner.
+When an incident occurs, report it promptly. For a report that can be shared publicly, [open an issue in this repository](https://github.com/rpothin/terraform-powerplatform-res-environment/issues/new/choose). Do not include private or sensitive information in a public issue or Discussion. To report a sensitive matter privately to the owner, email [raphael.pothin@gmail.com](mailto:raphael.pothin@gmail.com). You can also use [GitHub's abuse reporting form](https://github.com/contact/report-abuse) for matters covered by GitHub's policies; this reports to GitHub, not to the repository owner.
 
-The repository owner moderates this community, with Copilot assistance, and makes enforcement decisions. The owner will review reports received through the repository and respond on a best-effort basis, respecting privacy where possible.
+The repository owner moderates this community, with Copilot assistance, and makes enforcement decisions. The owner will review reports received through the repository or by email and respond on a best-effort basis, respecting privacy where possible.
 
 ## Addressing and Repairing Harm
 

@@ -11,7 +11,8 @@ This project is maintained on a best-effort basis by a single maintainer.
 ## Reporting Issues
 
 For security vulnerabilities, follow the process described in [SECURITY.md](SECURITY.md).
-For bugs or feature requests, open a GitHub issue.
+For actionable bugs or concrete proposals, open a GitHub issue. Start ideas and
+questions in Discussions; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Releases
 
