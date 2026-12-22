@@ -21,6 +21,10 @@ If you discover a security vulnerability in this module, please report it respon
    - Potential impact
    - Suggested fix (if any)
 
+This private reporting channel also accepts sensitive conduct reports; identify
+those submissions as conduct reports. All submissions are subject to repository
+review.
+
 ### What to Expect
 
 - **Acknowledgment** within a reasonable time of your report.

@@ -43,9 +43,11 @@ We agree to restrict the following behaviors in our community. Instances, threat
 
 Tensions can occur between community members even when they are trying their best to collaborate. Not every conflict represents a code of conduct violation, and this Code of Conduct reinforces encouraged behaviors and norms that can help avoid conflicts and minimize harm.
 
-When an incident occurs, report it promptly. For a report that can be shared publicly, [open an issue in this repository](https://github.com/rpothin/terraform-powerplatform-res-environment/issues/new/choose). Do not include private or sensitive information in a public issue or Discussion. To report a sensitive matter privately to the owner, email [raphael.pothin@gmail.com](mailto:raphael.pothin@gmail.com). You can also use [GitHub's abuse reporting form](https://github.com/contact/report-abuse) for matters covered by GitHub's policies; this reports to GitHub, not to the repository owner.
+When an incident occurs, report it promptly. To report an existing public post, use GitHub's **Report content** option as described in [GitHub's reporting guidance](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam). Do not include private or sensitive information in a public issue or Discussion.
 
-The repository owner moderates this community, with Copilot assistance, and makes enforcement decisions. The owner will review reports received through the repository or by email and respond on a best-effort basis, respecting privacy where possible.
+For sensitive conduct matters, use the repository's [private vulnerability reporting](https://github.com/rpothin/terraform-powerplatform-res-environment/security/advisories) route: select **Report a vulnerability** and identify the submission as a conduct report. This channel also accepts security reports; all submissions are subject to repository review.
+
+The repository owner moderates this community, with Copilot assistance, and makes enforcement decisions. The owner will review reports received through the repository and respond on a best-effort basis, respecting privacy where possible.
 
 ## Addressing and Repairing Harm
 
